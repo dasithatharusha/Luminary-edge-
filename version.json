@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
-  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.1.1/LuminaryEdge_v1.1.1.zip",
-  "notes": "Footprint OFF at startup (fixes BTC lag), plus Chart Settings Save Template"
+  "version": "1.1.2",
+  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.1.2/LuminaryEdge_v1.1.2.zip",
+  "notes": "Drawings persist across close/reopen, indicators & symbol persist on F5/Ctrl+F5 refresh, and OFF button highlight fix"
 }
