@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.1.0/LuminaryEdge_v1.1.0.zip",
-  "notes": "1m pure chart startup, Light Mode DOM Trader & Tape high-contrast colors, and Chart Settings Save Template"
+  "version": "1.1.1",
+  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.1.1/LuminaryEdge_v1.1.1.zip",
+  "notes": "Footprint OFF at startup (fixes BTC lag), plus Chart Settings Save Template"
 }
