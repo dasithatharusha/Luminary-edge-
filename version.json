@@ -1,5 +1,5 @@
 {
-  "version": "1.0.7",
-  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.0.7/LuminaryEdge_v1.0.7.zip",
-  "notes": "Fixed Range Volume Profile opacity & Volume Profile colors/opacity fix"
+  "version": "1.0.8",
+  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.0.8/LuminaryEdge_v1.0.8.zip",
+  "notes": "Snapshot preview card clamping & auto-close on Save, plus auto-update UI fix"
 }
