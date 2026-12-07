@@ -1,5 +1,5 @@
 {
-  "version": "1.1.6",
-  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.1.6/LuminaryEdge_v1.1.6.zip",
-  "notes": "Footprint OFF restores saved candle colors, License modal shows exact remaining days+hours countdown"
+  "version": "1.1.7",
+  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.1.7/LuminaryEdge_v1.1.7.zip",
+  "notes": "License Expired fix (exact days+hours countdown), 60s client heartbeat to Admin Panel, and cache-buster v117"
 }
