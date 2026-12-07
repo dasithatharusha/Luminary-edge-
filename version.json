@@ -1,5 +1,5 @@
 {
-  "version": "1.2.2",
-  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.2.2/LuminaryEdge_v1.2.2.zip",
-  "notes": "Swarm QA fixes: CVD timeScale sync, Footprint Light-Mode contrast, Tape rebuild on theme change, Short Position opacity, Worker DEMO/PRO plan, and Updater Zip Slip + URL allowlist"
+  "version": "1.2.3",
+  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.2.3/LuminaryEdge_v1.2.3.zip",
+  "notes": "Top bar Refresh & Step-by-Step Undo (clears control dots), 90m timeframe, and cache-buster v123"
 }
