@@ -1,5 +1,5 @@
 {
-  "version": "1.1.7",
-  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.1.7/LuminaryEdge_v1.1.7.zip",
-  "notes": "License Expired fix (exact days+hours countdown), 60s client heartbeat to Admin Panel, and cache-buster v117"
+  "version": "1.1.8",
+  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.1.8/LuminaryEdge_v1.1.8.zip",
+  "notes": "CVD candle color persistence, Symbol switch autoScale fix, F5 overlay button sync, and cache-buster v118"
 }
