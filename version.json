@@ -1,5 +1,5 @@
 {
-  "version": "1.2.3",
-  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.2.3/LuminaryEdge_v1.2.3.zip",
-  "notes": "Top bar Refresh & Step-by-Step Undo (clears control dots), 90m timeframe, and cache-buster v123"
+  "version": "1.2.4",
+  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.2.4/LuminaryEdge_v1.2.4.zip",
+  "notes": "90m/5m & Symbol-Switch candle jump fixes (live 1m/1s sync, activeBucket merge), and cache-buster v124"
 }
