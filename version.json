@@ -1,5 +1,5 @@
 {
-  "version": "1.2.1",
-  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.2.1/LuminaryEdge_v1.2.1.zip",
-  "notes": "Custom 60fps HTML5 Canvas Chart Engine (100% locked H+V zoom/pan), Timeframe switch fix, free-floating crosshair, JS obfuscation & SHA-256 Hard-Lock"
+  "version": "1.2.2",
+  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.2.2/LuminaryEdge_v1.2.2.zip",
+  "notes": "Swarm QA fixes: CVD timeScale sync, Footprint Light-Mode contrast, Tape rebuild on theme change, Short Position opacity, Worker DEMO/PRO plan, and Updater Zip Slip + URL allowlist"
 }
