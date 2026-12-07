@@ -1,5 +1,5 @@
 {
-  "version": "1.1.5",
-  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.1.5/LuminaryEdge_v1.1.5.zip",
-  "notes": "F5 overlay state persistence fix (keeps Footprint/Big Trades/Absorption OFF), atomic updater, and cache-buster v115"
+  "version": "1.1.6",
+  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.1.6/LuminaryEdge_v1.1.6.zip",
+  "notes": "Footprint OFF restores saved candle colors, License modal shows exact remaining days+hours countdown"
 }
