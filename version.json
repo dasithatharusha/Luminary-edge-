@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.2.0/LuminaryEdge_v1.2.0.zip",
-  "notes": "Horizontal zoom/pan 100% lock (TradingView-style update), F5 syncOffText fix, CVD colors persistence, and cache-buster v120"
+  "version": "1.2.1",
+  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.2.1/LuminaryEdge_v1.2.1.zip",
+  "notes": "Custom 60fps HTML5 Canvas Chart Engine (100% locked H+V zoom/pan), Timeframe switch fix, free-floating crosshair, JS obfuscation & SHA-256 Hard-Lock"
 }
