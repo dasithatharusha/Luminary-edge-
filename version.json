@@ -1,5 +1,5 @@
 {
-  "version": "1.1.8",
-  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.1.8/LuminaryEdge_v1.1.8.zip",
-  "notes": "CVD candle color persistence, Symbol switch autoScale fix, F5 overlay button sync, and cache-buster v118"
+  "version": "1.1.9",
+  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.1.9/LuminaryEdge_v1.1.9.zip",
+  "notes": "Zoom/pan auto-align fix, F5 overlay button text sync (syncOffText), and cache-buster v119"
 }
