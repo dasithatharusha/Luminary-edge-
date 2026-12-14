@@ -1,5 +1,5 @@
 {
-  "version": "1.2.72",
-  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.2.72/LuminaryEdge_v1.2.72.zip",
+  "version": "1.2.73",
+  "download_url": "https://github.com/dasithatharusha/Luminary-edge-/releases/download/v1.2.73/LuminaryEdge_v1.2.73.zip",
   "notes": "Fixed Footprint cluster container background and border readability in Light Mode, and switched auto-updater to GitHub Releases API."
 }
